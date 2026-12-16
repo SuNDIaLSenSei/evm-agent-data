@@ -1,0 +1,7 @@
+{
+  "bucket_count": 64,
+  "bucket_rule": "numeric_project_suffix % 64",
+  "default_project_id": "PROJ_0001",
+  "source_file": "risk_features_min.csv",
+  "total_projects": 4000
+}
