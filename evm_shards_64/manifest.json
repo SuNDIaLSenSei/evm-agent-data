@@ -1,0 +1,8 @@
+{
+  "bucket_count": 64,
+  "bucket_rule": "numeric_project_suffix % 64",
+  "default_project_id": "PROJ_0001",
+  "source_commit": "c34772bc2dee43a4d6fb018fc994c1d529feef4e",
+  "total_projects": 4000,
+  "total_rows": 72549
+}
