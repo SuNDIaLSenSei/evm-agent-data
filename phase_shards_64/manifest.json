@@ -1,0 +1,20 @@
+{
+  "bucket_count": 64,
+  "bucket_rule": "numeric_project_suffix % 64",
+  "source_file": "clean_ev_monthly_taged_phase.csv",
+  "columns": [
+    "Project_ID",
+    "Month",
+    "Phase_EN"
+  ],
+  "total_projects": 4000,
+  "total_rows": 72549,
+  "phases": {
+    "Closure & Handover": 6180,
+    "Design & Procurement": 10571,
+    "Implementation & Construction": 30457,
+    "Initiation & Planning": 7147,
+    "Post-plan Extension": 4614,
+    "Testing & Acceptance": 13580
+  }
+}
